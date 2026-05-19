@@ -1,4 +1,5 @@
 #!/bin/bash
+echo "$(date +%s%N) launch.sh $$ $*" >> /tmp/launch.log
 MAX=2
 WS_DATA=$(hyprctl activeworkspace -j)
 WS_ID=$(echo "$WS_DATA" | jq '.id')

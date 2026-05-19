@@ -1,0 +1,199 @@
+window.Bar {
+  background: transparent;
+  color: #c0caf5;
+  font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-top: 8px;
+}
+
+window.Bar centerbox {
+  background: #1a1b26;
+  border: 1px solid #3b3d5c;
+  border-radius: 14px;
+  margin: 6px 10px;
+  padding: 0 10px;
+  min-height: 36px;
+}
+
+window.Bar button {
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  padding: 2px 8px;
+  margin: 2px;
+  color: #565f89;
+  font-weight: 500;
+}
+
+window.Bar button:hover {
+  background: #24253a;
+  color: #a9b1d6;
+}
+
+window.Bar .workspace-btn {
+  padding: 4px 6px;
+  margin: 2px 1px;
+  border-radius: 6px;
+  font-size: 13px;
+  min-width: 24px;
+  color: #565f89;
+}
+
+window.Bar .workspace-btn.occupied {
+  color: #a9b1d6;
+}
+
+window.Bar .workspace-btn.active {
+  background: #7aa2f7;
+  color: #1a1b26;
+  border-radius: 100px;
+  padding: 0;
+  margin: 2px;
+}
+
+window.Bar .clock-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  border-radius: 10px;
+  min-width: 0;
+}
+
+window.Bar .clock-btn:hover {
+  background: rgba(26, 27, 38, 0.6);
+  border: 1px solid rgba(122, 162, 247, 0.3);
+}
+
+window.Bar .clock-btn {
+  background: rgba(26, 27, 38, 0.45);
+  border: 1px solid rgba(122, 162, 247, 0.2);
+  border-radius: 10px;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+}
+
+window.Bar .clock-btn:hover {
+  background: rgba(26, 27, 38, 0.6);
+  border-color: rgba(122, 162, 247, 0.4);
+}
+
+window.Bar .clock {
+  padding: 6px 18px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #c0caf5;
+  letter-spacing: 0.5px;
+}
+
+window.Bar .title {
+  font-size: 13px;
+  color: #565f89;
+  padding: 0 4px;
+}
+
+window.Bar .layout {
+  font-size: 20px;
+  padding: 2px 6px;
+  font-family: "Noto Color Emoji", "JetBrainsMono Nerd Font", sans-serif;
+}
+
+window.Bar .control-btn {
+  padding: 2px 6px;
+  color: #c0caf5;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+window.Bar .end-box {
+  background: rgba(26, 27, 38, 0.45);
+  border: 1px solid rgba(122, 162, 247, 0.2);
+  border-radius: 10px;
+  padding: 0 6px;
+}
+
+window.Bar .stats {
+  padding: 0 4px;
+}
+
+window.Bar .stat-cpu {
+  font-size: 17px;
+  color: #f7768e;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+window.Bar .stat-mem {
+  font-size: 17px;
+  color: #7dcfff;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+window.Bar .tray {
+  padding: 2px 4px;
+}
+
+window.Bar .tray-item {
+  padding: 2px 4px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+}
+
+window.Bar .tray-item:hover {
+  background: #24253a;
+}
+
+window.Bar .separator {
+  background: #3b3d5c;
+  min-width: 1px;
+  min-height: 18px;
+}
+
+window.Bar popover,
+window.Bar popover.background,
+window.Bar popover > .background {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+}
+
+window.Bar .calendar-box {
+  background: #1a1b26;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 16px;
+}
+
+window.Bar .cal-text {
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 14px;
+  color: #c0caf5;
+  line-height: 1.5;
+}
+
+window.Bar .power-menu {
+  background: #1a1b26;
+  border: none;
+  border-radius: 10px;
+  padding: 6px;
+}
+
+window.Bar .power-btn {
+  padding: 6px 16px;
+  font-size: 14px;
+  color: #c0caf5;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+}
+
+window.Bar .power-btn:hover {
+  background: #24253a;
+  color: #f7768e;
+}
