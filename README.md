@@ -1,14 +1,14 @@
 # Hyprland Config
 
-Tokyo Night themed Hyprland setup with ags v3 bar, fuzzel launcher, and swayidle.
+Конфиг Hyprland в Tokyo Night стиле с панелью на ags v3, лаунчером fuzzel и управлением питанием.
 
-## Includes
+## Состав
 
-- **hypr/** — Hyprland config (keybinds, monitor, decorations)
-- **ags/** — GTK bar (workspaces, clock, system tray, volume, CPU/RAM, power menu)
-- **fuzzel/** — App launcher with Tokyo Night theme
+- **hypr/** — конфиг Hyprland (клавиши, монитор, оформление)
+- **ags/** — панель (рабочие столы, часы, трей, звук, CPU/RAM, меню питания)
+- **fuzzel/** — лаунчер приложений в Tokyo Night
 
-## Quick Install
+## Быстрая установка
 
 ```bash
 git clone https://github.com/PerfLite/hyprland-config.git ~/hyprland-config
@@ -16,11 +16,11 @@ cd ~/hyprland-config
 chmod +x setup.sh && ./setup.sh
 ```
 
-Then add to `hyprland.conf`:
+После установки добавить в `hyprland.conf`:
 ```
 exec-once = env PATH=~/.config/ags/node_modules/.bin:/usr/local/bin:/usr/bin ags run --directory ~/.config/ags
 exec-once = swayidle -w timeout 180 'brightnessctl -s set 10%' resume 'brightnessctl -r'
 ```
 
-## Dependencies
+## Зависимости
 ags, brightnessctl, fuzzel, jq, kitty, nm-applet, sass, swayidle, yad
